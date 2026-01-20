@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pydantic
+python-multipart
+firebase-admin
+google-cloud-firestore
+cryptography
+web3
+scikit-learn
+pandas
+numpy
+joblib
+xgboost
+python-jose[cryptography]
+passlib[bcrypt]
+pymongo
